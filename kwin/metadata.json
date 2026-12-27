@@ -1,0 +1,11 @@
+{
+  "KPackageStructure": "KWin/Script",
+  "KPlugin": {
+    "Id": "nova-island-fullscreen",
+    "Name": "NOVA Island • Fullscreen",
+    "Description": "Report fullscreen state and Steam game windows to NOVA Island",
+    "Version": "0.1.0",
+    "License": "MIT"
+  },
+  "X-Plasma-API": "javascript"
+}

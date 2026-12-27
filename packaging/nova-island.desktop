@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=NOVA Island
+Comment=Media, timers and live activities for Plasma
+Comment[ru]=Музыка, таймеры и события для Plasma
+Exec=nova-island
+Icon=nova-island
+Categories=Utility;Qt;KDE;
+Terminal=false
+Actions=Settings;
+[Desktop Action Settings]
+Name=Settings
+Name[ru]=Настройки
+Exec=nova-island --settings
